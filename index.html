@@ -269,28 +269,13 @@
 
 
     .btn.secondary{background:rgba(255,255,255,.68);color:var(--ink);border:1px solid rgba(91,70,121,.25)}.btn.secondary:hover{background:#fff;transform:translateY(-2px)}
-    .shuffle-section{background:linear-gradient(132deg,#f1e8fb 0%,#e9edfc 52%,#fbebf5 100%);color:#332849}
-    .shuffle-section .kicker{color:#8061a2}
-    .shuffle-section .section-intro{color:#5c526c}
-    .shuffle-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:-12px 0 22px}
-    .shuffle-hint{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#756887;font-weight:750}
-    .shuffle-button{display:inline-flex;align-items:center;gap:10px;border:1px solid #8061a2;background:rgba(255,255,255,.55);color:#503c6c;padding:12px 19px;border-radius:999px;font-weight:750;cursor:pointer;transition:transform .2s ease,background .2s ease}
-    .shuffle-button:hover{transform:translateY(-2px);background:#fff}
-    .shuffle-button span{font-size:20px}
-    .shuffle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-    .shuffle-card{position:relative;display:flex;flex-direction:column;min-height:310px;padding:25px;border:1px solid rgba(103,79,139,.18);border-radius:22px;background:rgba(255,255,255,.68);box-shadow:0 12px 34px rgba(76,58,108,.07);overflow:hidden;animation:cardArrive .38s ease both}
-    .shuffle-card:nth-child(2){background:rgba(255,255,255,.82)}
-    .shuffle-card:nth-child(3){background:rgba(247,241,255,.9)}
-    .shuffle-number{font-size:10px;font-weight:850;letter-spacing:.12em;color:#8b72a8}
-    .shuffle-symbol{display:grid;place-items:center;width:48px;height:48px;margin:24px 0 19px;border-radius:16px;background:linear-gradient(135deg,#e8dcf5,#dce4fa);color:#70558f;font-size:25px}
-    .shuffle-card h3{font-family:var(--serif);font-size:clamp(25px,2.4vw,34px);line-height:1.02;letter-spacing:-.035em;font-weight:400;margin:0 0 12px;color:#352849}
-    .shuffle-card p{font-size:15px;line-height:1.55;color:#62586e;margin:0 0 25px}
-    .shuffle-foot{margin-top:auto;padding-top:15px;border-top:1px solid rgba(103,79,139,.17);font-size:10px;font-weight:850;letter-spacing:.1em;color:#8b72a8}
-    .shuffle-note{margin:18px 0 0;color:#756887;font-size:13px}
-    @keyframes cardArrive{from{opacity:.45;transform:translateY(9px) rotate(-.5deg)}to{opacity:1;transform:none}}
-    @media(max-width:900px){.shuffle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shuffle-card{min-height:290px}}
-    @media(max-width:560px){.shuffle-grid{grid-template-columns:1fr}.shuffle-card{min-height:260px}.shuffle-toolbar{align-items:flex-start;flex-direction:column}.shuffle-button{align-self:flex-start}}
-    @media(prefers-reduced-motion:reduce){.shuffle-card{animation:none}}
+    .shuffle-section{background:linear-gradient(132deg,#f1e8fb 0%,#e9edfc 52%,#fbebf5 100%);color:#332849}.shuffle-section .kicker{color:#8061a2}.shuffle-section .section-intro{color:#5c526c}
+.deck-layout{display:flex;align-items:center;justify-content:center;gap:clamp(35px,7vw,100px);padding:12px 0 4px}.deck-stage{position:relative;width:min(100%,470px);height:390px;flex:0 1 470px}
+.deck-back{position:absolute;inset:8px 12px 0;border-radius:26px;border:1px solid rgba(103,79,139,.22);background:linear-gradient(145deg,#d9c9ec,#cbd6f2);box-shadow:0 18px 38px rgba(76,58,108,.08)}.deck-back-three{transform:translate(13px,13px) rotate(5deg);opacity:.55}.deck-back-two{transform:translate(7px,7px) rotate(2.5deg);opacity:.8;background:linear-gradient(145deg,#e6d9f2,#dbe3f7)}.deck-back-one{transform:translate(2px,2px) rotate(-1deg);background:linear-gradient(145deg,#f8f3fc,#edf0fb)}
+.deck-cards{position:absolute;inset:0}.deck-card{position:absolute;inset:0;display:flex;flex-direction:column;padding:clamp(25px,4vw,38px);border:1px solid rgba(103,79,139,.2);border-radius:26px;background:rgba(255,255,255,.97);box-shadow:0 22px 48px rgba(76,58,108,.14);overflow:hidden;opacity:0;visibility:hidden;transform:translateX(28px) rotate(2deg) scale(.98);transition:opacity .24s ease,transform .24s ease,visibility .24s}.deck-card:first-child{opacity:1;visibility:visible;transform:none;z-index:2}.deck-card.is-leaving{opacity:0;visibility:hidden;transform:translateX(70px) rotate(8deg) scale(.94);z-index:3}
+.deck-number{font-size:10px;font-weight:850;letter-spacing:.13em;color:#8b72a8}.deck-symbol{display:grid;place-items:center;width:50px;height:50px;margin:25px 0 21px;border-radius:17px;background:linear-gradient(135deg,#e8dcf5,#dce4fa);color:#70558f;font-size:26px}.deck-card h3{font-family:var(--serif);font-size:clamp(27px,3vw,39px);line-height:1.02;letter-spacing:-.035em;font-weight:400;margin:0 0 15px;color:#352849}.deck-card p{font-size:15px;line-height:1.6;color:#62586e;margin:0 0 25px;max-width:390px}.deck-foot{margin-top:auto;padding-top:17px;border-top:1px solid rgba(103,79,139,.17);font-size:10px;font-weight:850;letter-spacing:.1em;color:#8b72a8}
+.deck-controls{width:220px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}.deck-count{font-size:11px;letter-spacing:.15em;font-weight:850;color:#8061a2}.shuffle-button{display:inline-flex;align-items:center;gap:10px;border:1px solid #8061a2;background:rgba(255,255,255,.65);color:#503c6c;padding:13px 19px;border-radius:999px;font-weight:750;cursor:pointer;transition:transform .2s ease,background .2s ease}.shuffle-button:hover{transform:translateY(-2px);background:#fff}.shuffle-button span{font-size:20px}.deck-instruction{font-size:13px;line-height:1.55;color:#756887}
+@media(max-width:760px){.deck-layout{flex-direction:column;gap:25px}.deck-stage{width:min(100%,470px);height:365px;flex:none}.deck-controls{width:min(100%,470px);align-items:center;text-align:center}}@media(max-width:480px){.deck-stage{height:390px}.deck-card{padding:25px}.deck-card h3{font-size:29px}.deck-card p{font-size:14px}}@media(prefers-reduced-motion:reduce){.shuffle-card{animation:none}}
 
 </style>
 </head>
@@ -318,21 +303,16 @@
       </div>
     </section>
 
-    <section class="shuffle-section" id="what-i-bring">
-    <div class="shell">
-      <div class="section-head reveal"><div><span class="kicker">A little more about my approach</span><h2>Shuffle the cards. See what I bring.</h2></div><p class="section-intro">There’s more to good marketing leadership than a list of skills. Here are a few of the ways I think, what I look for and the value I aim to bring to a business.</p></div>
-      <div class="shuffle-toolbar"><span class="shuffle-hint">A different perspective, every time.</span><button class="shuffle-button" id="shuffle-cards" type="button"><span aria-hidden="true">↻</span> Shuffle cards</button></div>
-      <div class="shuffle-grid" id="shuffle-grid" aria-live="polite">
-        <article class="shuffle-card"><span class="shuffle-number">01 / THE BIG PICTURE</span><span class="shuffle-symbol">✳</span><h3>Marketing should move the business forward.</h3><p>I start with the business ambition, understand the audience and market, then build a marketing direction that connects the two.</p><span class="shuffle-foot">STRATEGY WITH PURPOSE</span></article>
-        <article class="shuffle-card"><span class="shuffle-number">02 / THE BRAND</span><span class="shuffle-symbol">◇</span><h3>Make the brand mean something.</h3><p>Strong brands are more than attractive visuals. I bring positioning, personality and consistency together to create a brand people recognise and remember.</p><span class="shuffle-foot">IDENTITY · POSITIONING · EXPERIENCE</span></article>
-        <article class="shuffle-card"><span class="shuffle-number">03 / THE OPPORTUNITY</span><span class="shuffle-symbol">↗</span><h3>Find the opportunity others overlook.</h3><p>I look at customers, competitors, products and the wider market to spot where the business can stand out, grow and create value.</p><span class="shuffle-foot">COMMERCIAL CURIOSITY</span></article>
-        <article class="shuffle-card"><span class="shuffle-number">04 / THE CONNECTION</span><span class="shuffle-symbol">∞</span><h3>Every channel should tell one story.</h3><p>Digital, traditional, content, partnerships and customer experience should work together — not compete for attention or feel disconnected.</p><span class="shuffle-foot">INTEGRATED THINKING</span></article>
-        <article class="shuffle-card"><span class="shuffle-number">05 / THE CREATIVE</span><span class="shuffle-symbol">✎</span><h3>Make the strategy impossible to ignore.</h3><p>I bring ideas to life through creative direction, design and storytelling, keeping the work distinctive while staying true to the brand and its goals.</p><span class="shuffle-foot">CREATIVITY WITH DIRECTION</span></article>
-        <article class="shuffle-card"><span class="shuffle-number">06 / THE DELIVERY</span><span class="shuffle-symbol">↗</span><h3>Good ideas deserve great execution.</h3><p>I value clear priorities, thoughtful planning and strong relationships. The details matter — because that’s where strategy becomes real.</p><span class="shuffle-foot">OWNERSHIP · COLLABORATION · ACTION</span></article>
-      </div>
-      <p class="shuffle-note">A few principles I bring to the table — not a list of job titles or claims.</p>
-    </div>
-  </section>
+    <section class="shuffle-section" id="what-i-bring"><div class="shell">
+<div class="section-head reveal"><div><span class="kicker">Beyond the job description</span><h2>A few cards on the way I think.</h2></div><p class="section-intro">Good marketing leadership is about judgement as much as expertise. Move through the deck to see the perspective I bring to the table.</p></div>
+<div class="deck-layout"><div class="deck-stage" aria-label="A deck of six cards"><div class="deck-back deck-back-three" aria-hidden="true"></div><div class="deck-back deck-back-two" aria-hidden="true"></div><div class="deck-back deck-back-one" aria-hidden="true"></div><div class="deck-cards" id="deck-cards" aria-live="polite">
+<article class="deck-card"><span class="deck-number">01 / MY POINT OF VIEW</span><span class="deck-symbol">✳</span><h3>Start with the business. Not the algorithm.</h3><p>Marketing should serve a clear ambition. I want to understand where a business is going, who it needs to reach and what progress should look like.</p><span class="deck-foot">PURPOSE BEFORE ACTIVITY</span></article>
+<article class="deck-card"><span class="deck-number">02 / MY POINT OF VIEW</span><span class="deck-symbol">◇</span><h3>Make people feel something about the brand.</h3><p>A brand is the impression people carry away. I care about building a recognisable point of view and making every interaction feel considered.</p><span class="deck-foot">MEANING · MEMORY · TRUST</span></article>
+<article class="deck-card"><span class="deck-number">03 / MY POINT OF VIEW</span><span class="deck-symbol">↗</span><h3>Stay curious about the commercial opportunity.</h3><p>I look beyond the obvious campaign brief: customer needs, market shifts and overlooked opportunities can reveal a stronger route to growth.</p><span class="deck-foot">CURIOSITY WITH COMMERCIAL INSTINCT</span></article>
+<article class="deck-card"><span class="deck-number">04 / MY POINT OF VIEW</span><span class="deck-symbol">∞</span><h3>Bring the whole experience together.</h3><p>Customers don't experience departments or channels in isolation. The story should connect from first impression to the relationship that follows.</p><span class="deck-foot">ONE BRAND · ONE CONNECTED EXPERIENCE</span></article>
+<article class="deck-card"><span class="deck-number">05 / MY POINT OF VIEW</span><span class="deck-symbol">✎</span><h3>Be creatively ambitious. Stay strategically grounded.</h3><p>I love distinctive ideas, but creativity needs a reason to exist. The strongest work is memorable and moves the business towards its goals.</p><span class="deck-foot">IMAGINATION WITH INTENTION</span></article>
+<article class="deck-card"><span class="deck-number">06 / MY POINT OF VIEW</span><span class="deck-symbol">✦</span><h3>Take ownership from idea to outcome.</h3><p>I believe in clear decisions, thoughtful collaboration and seeing things through. A strategy only matters when people can bring it to life.</p><span class="deck-foot">CLARITY · COLLABORATION · DELIVERY</span></article>
+</div></div><div class="deck-controls"><span class="deck-count" id="deck-count">CARD 01 OF 06</span><button class="shuffle-button" id="shuffle-cards" type="button"><span aria-hidden="true">↻</span> Next card — send to back</button><span class="deck-instruction">One card at a time. Keep going to make your way through the deck.</span></div></div></div></section>
 
     <div class="ticker" aria-label="Marketing capabilities"><div class="ticker-track">
       <span>Marketing leadership</span><b>✦</b><span>Brand positioning</span><b>✦</b><span>Commercial growth</span><b>✦</b><span>Integrated marketing</span><b>✦</b><span>Digital transformation</span><b>✦</b><span>Creative direction</span><b>✦</b><span>Campaign management</span><b>✦</b><span>Stakeholder leadership</span><b>✦</b>
@@ -443,24 +423,25 @@
     }));
 
 
-    const shuffleGrid = document.querySelector('#shuffle-grid');
-    const shuffleButton = document.querySelector('#shuffle-cards');
-    if (shuffleGrid && shuffleButton) {
-      shuffleButton.addEventListener('click', () => {
-        const cards = Array.from(shuffleGrid.children);
-        for (let i = cards.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [cards[i], cards[j]] = [cards[j], cards[i]];
-        }
-        shuffleGrid.replaceChildren(...cards);
-        cards.forEach((card, index) => {
-          card.style.animation = 'none';
-          void card.offsetWidth;
-          card.style.animation = '';
-          const number = card.querySelector('.shuffle-number');
-          if (!number.dataset.label) number.dataset.label = number.textContent.split(' / ').slice(1).join(' / ');
-          number.textContent = String(index + 1).padStart(2, '0') + ' / ' + number.dataset.label;
-        });
+    const deck = document.querySelector('#deck-cards');
+    const nextCardButton = document.querySelector('#shuffle-cards');
+    const deckCount = document.querySelector('#deck-count');
+    if (deck && nextCardButton && deckCount) {
+      let moving = false;
+      nextCardButton.addEventListener('click', () => {
+        if (moving || !deck.firstElementChild || deck.children.length < 2) return;
+        moving = true;
+        const topCard = deck.firstElementChild;
+        topCard.classList.add('is-leaving');
+        window.setTimeout(() => {
+          deck.appendChild(topCard);
+          Array.from(deck.children).forEach((card, index) => {
+            card.classList.remove('is-leaving');
+            card.style.zIndex = String(deck.children.length - index);
+          });
+          deckCount.textContent = 'CARD 01 OF ' + String(deck.children.length).padStart(2, '0');
+          moving = false;
+        }, 250);
       });
     }
 
