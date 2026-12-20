@@ -212,6 +212,61 @@
     .process{background:var(--wine)}.process-grid{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.16)}.step{background:var(--wine)}
     .tool{border-radius:2px;background:var(--white)}.contact{background:#211b18}.contact h2 em{color:var(--gold)}
     .section-head{margin-bottom:38px}.proof-item{padding:26px 30px}.timeline-row{padding:17px 0}
+
+    /* Creative gradient identity refresh */
+    :root{--ink:#29223a;--paper:#f7f3fb;--white:#fffaff;--red:#8d70b5;--wine:#55406f;--gold:#b9a1d4;--sage:#8e83a4;--line:rgba(67,49,91,.16);--muted:#766d82;--serif:'DM Serif Display',Georgia,serif;--sans:'Inter','Aptos','Helvetica Neue',Arial,sans-serif}
+    html,body{background:var(--paper);color:var(--ink)}
+    body{background:linear-gradient(135deg,#f7f1ff 0%,#f1f3ff 42%,#fff5fb 100%);background-attachment:fixed}
+    .nav{border-bottom-color:rgba(78,59,110,.15)}
+    .brand-mark{background:linear-gradient(145deg,#8064a8,#9da7dc);color:#fff;border-radius:13px;box-shadow:0 8px 22px rgba(91,73,137,.18)}
+    .brand i{background:#b98fd0}
+    .nav-cta{border:1px solid rgba(94,72,128,.35);border-radius:999px;background:rgba(255,255,255,.5)}
+    .hero{min-height:calc(94svh - 82px)}
+    .hero:before{content:'';position:absolute;z-index:-1;inset:2% -5% 5% -5%;border-radius:42px;background:linear-gradient(120deg,rgba(218,199,242,.64),rgba(207,220,250,.68) 52%,rgba(250,220,238,.55));filter:blur(.2px)}
+    h1{font-family:var(--serif);font-size:clamp(70px,10vw,154px);letter-spacing:-.065em;color:#332849}
+    h1 span{font-family:var(--sans);font-weight:650;color:#65567f;letter-spacing:-.045em}
+    .eyebrow:before{background:#9a7fbd}
+    .hero-copy{color:#554b65}
+    .portrait-frame{background:rgba(255,255,255,.72);padding:11px;border-radius:24px;box-shadow:18px 18px 0 rgba(148,126,190,.32)}
+    .portrait-frame img{border-radius:16px;filter:saturate(.96)}
+    .portrait-note{border:0;border-radius:14px;background:#fffaff;color:#5b4777;box-shadow:0 12px 35px rgba(67,49,91,.16)}
+    .orbit{border-color:#9276b4;background:rgba(255,255,255,.35)}
+    .ticker{background:linear-gradient(100deg,#6f568f,#8795c9,#a97eac);border:0}
+    .ticker-track b{color:#f4d9ee}
+    .proof{background:rgba(255,255,255,.66);backdrop-filter:blur(12px);border-color:rgba(110,86,145,.15)}
+    .proof-number{color:#735a98}
+    .proof-item{border-color:rgba(110,86,145,.15)}
+    .filter{border-radius:999px;border-color:rgba(104,82,139,.25);background:rgba(255,255,255,.48)}
+    .filter.active,.filter:hover{background:#70578f;border-color:#70578f}
+    .project{border:0;border-radius:24px;background:#4e3b67;box-shadow:0 18px 50px rgba(66,49,91,.13)}
+    .project-media img{filter:saturate(.9) brightness(.84)}
+    .project:hover .project-media img{filter:saturate(1) brightness(.72)}
+    .project-content{background:linear-gradient(180deg,rgba(29,22,45,.02),rgba(35,25,51,.82))}
+    .tag{border-radius:999px}
+    .process{background:linear-gradient(130deg,#5c4778,#7c79aa 58%,#a37ca5);color:#fff}
+    .process .kicker{color:#f1d9fa}
+    .process .section-intro{color:#f1eafa}
+    .capability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .capability{min-height:230px;padding:26px;border:1px solid rgba(255,255,255,.28);border-radius:22px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);transition:transform .25s ease,background .25s ease}
+    .capability:hover{transform:translateY(-5px);background:rgba(255,255,255,.2)}
+    .cap-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:rgba(255,255,255,.2);font-size:28px;color:#fff;margin-bottom:25px}
+    .capability h3{font-family:var(--serif);font-size:25px;font-weight:400;margin:0 0 8px}
+    .capability p{margin:0;color:#f0e9f7;font-size:15px}
+    .proof .section-head h2{color:#332849}
+    .about-text em{color:#8669aa}
+    .timeline{border-color:rgba(90,70,120,.2)}
+    .timeline-row{border-color:rgba(90,70,120,.16)}
+    .tool{border:1px solid rgba(112,87,145,.18);border-radius:999px;background:rgba(255,255,255,.7)}
+    .contact{background:linear-gradient(125deg,#28213a,#51406a 65%,#76638f)}
+    .contact h2 em{color:#e7c7ed}
+    .contact .btn.primary{background:#fffaff;color:#49365f;border-color:#fffaff}
+    .contact .btn:not(.primary){border-radius:999px}
+    .contact .kicker{color:#e4d1f3}
+    .footer{border-color:rgba(255,255,255,.24)}
+    .modal-inner{background:#fffaff}
+    @media(max-width:900px){.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:before{inset:0 -3% 4%}}
+    @media(max-width:560px){.capability-grid{grid-template-columns:1fr}.capability{min-height:0}.hero:before{border-radius:26px}.portrait-frame{box-shadow:9px 9px 0 rgba(148,126,190,.32)}}
+
 </style>
 </head>
 <body>
@@ -226,9 +281,9 @@
   <main id="top">
     <section class="shell hero">
       <div>
-        <p class="eyebrow">Marketing & business operations · Aberdeen</p>
-        <h1>Siddiqah<span>Marketing, business and ideas — made real.</span></h1>
-        <p class="hero-copy">I bring marketing, business coordination and customer experience together — from shaping campaigns and building websites to organising people, suppliers and the detail that gets work delivered.</p>
+        <p class="eyebrow">Marketing strategy · creative direction · digital growth</p>
+        <h1>Siddiqah<span>Marketing leadership with a creative point of view.</span></h1>
+        <p class="hero-copy">I’m an internationally experienced marketing professional with an MSc in Digital Marketing, a hands-on approach to brand building and the confidence to take ideas from strategy to execution. From integrated campaigns and digital growth to websites, e-commerce and creative direction, I bring the bigger picture and the practical detail together.</p>
         <div class="actions"><a class="btn primary" href="#work">Explore the work</a><a class="btn" href="assets/Siddiqah_Auckbarallee_CV.pdf" target="_blank">Download CV</a></div>
       </div>
       <div class="hero-portrait" aria-label="Portrait of Siddiqah Auckbarallee">
@@ -245,16 +300,16 @@
 
     <section class="proof">
       <div class="shell proof-grid reveal">
-        <div class="proof-item"><div class="proof-number">£11,000+</div><div class="proof-label">planned, coordinated and communicated across digital and community channels</div></div>
-        <div class="proof-item"><div class="proof-number">3</div><div class="proof-label">areas brought together: marketing, business operations and people</div></div>
-        <div class="proof-item"><div class="proof-number">End-to-end</div><div class="proof-label">from business planning and customer insight to campaigns, operations and delivery</div></div>
+        <div class="proof-item"><div class="proof-number">£21,240</div><div class="proof-label">raised through The Bread Maker’s Pedal with Purpose fundraising campaign</div></div>
+        <div class="proof-item"><div class="proof-number">2</div><div class="proof-label">markets shaping my experience: Mauritius and the United Kingdom</div></div>
+        <div class="proof-item"><div class="proof-number">360°</div><div class="proof-label">marketing experience, from strategic planning to creative production and delivery</div></div>
       </div>
     </section>
 
     <section id="work" class="shell">
       <div class="section-head reveal">
         <div><span class="kicker">Selected work</span><h2>Proof, not promises.</h2></div>
-        <p class="section-intro">Selected projects across marketing, brand development, business planning and communications. Each case study explains the context, my contribution and the thinking behind the work.</p>
+        <p class="section-intro">Real projects, real brands and the thinking behind the work — from community campaigns and premium retail to independent brand building.</p>
       </div>
       <div class="filter-bar reveal" role="group" aria-label="Filter projects">
         <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="campaign">Campaigns</button><button class="filter" data-filter="content">Content</button><button class="filter" data-filter="brand">Brand & web</button><button class="filter" data-filter="events">Events</button>
@@ -270,7 +325,7 @@
         </article>
         <article class="project reveal" data-categories="content campaign events">
           <div class="project-media"><img src="assets/breadmaker-web.webp" alt="The Bread Maker website and content"></div>
-          <div class="project-content"><div class="project-top"><span class="project-index">03</span><span class="tag">Social enterprise</span></div><div><h3>Stories people can enter</h3><p>Content and campaign communications that make the organisation’s social purpose, people and everyday work visible.</p><button class="project-open" data-case="bread">Open case study</button></div></div>
+          <div class="project-content"><div class="project-top"><span class="project-index">03</span><span class="tag">Social enterprise</span></div><div><h3>The Bread Maker</h3><p>Content and campaign communications that make the organisation’s social purpose, people and everyday work visible.</p><button class="project-open" data-case="bread">Open case study</button></div></div>
         </article>
         <article class="project brand-wf reveal" data-categories="brand content campaign">
           <div class="project-media"><img src="assets/wellfuck-spread.webp?v=2" alt="Well, Fuck. independent magazine brand"></div>
@@ -279,14 +334,16 @@
       </div>
     </section>
 
-    <section class="process">
+    <section class="process capabilities">
       <div class="shell">
-        <div class="section-head reveal"><div><span class="kicker">How I work</span><h2>Good ideas need sound planning — and proper delivery.</h2></div><p class="section-intro">My approach combines commercial awareness with practical delivery: understanding the objective, organising the work and communicating clearly with the people involved.</p></div>
-        <div class="process-grid reveal">
-          <div class="step"><b>01</b><h3>Understand the objective</h3><p>Research the audience, clarify the need and identify the practical and commercial priorities.</p></div>
-          <div class="step"><b>02</b><h3>Plan the approach</h3><p>Set priorities, define the message, map resources and choose the right channels.</p></div>
-          <div class="step"><b>03</b><h3>Coordinate delivery</h3><p>Bring together people, suppliers, information and timelines to move work forward.</p></div>
-          <div class="step"><b>04</b><h3>Review and improve</h3><p>Review feedback and outcomes, capture what worked and make the next decision more informed.</p></div>
+        <div class="section-head reveal"><div><span class="kicker">What I bring</span><h2>More than marketing. A complete creative toolkit.</h2></div><p class="section-intro">I move comfortably between strategic thinking and hands-on execution — bringing together the skills needed to build brands, connect with audiences and deliver measurable activity.</p></div>
+        <div class="capability-grid reveal">
+          <article class="capability"><span class="cap-icon" aria-hidden="true">✳</span><h3>Marketing strategy</h3><p>Brand positioning, audience insight, competitor research, marketing plans and growth priorities.</p></article>
+          <article class="capability"><span class="cap-icon" aria-hidden="true">↗</span><h3>Digital & e-commerce</h3><p>Website management, Shopify, customer journeys, SEO fundamentals and digital analytics.</p></article>
+          <article class="capability"><span class="cap-icon" aria-hidden="true">✎</span><h3>Creative direction</h3><p>Visual identity, graphic design, copywriting, photography, video and brand storytelling.</p></article>
+          <article class="capability"><span class="cap-icon" aria-hidden="true">◎</span><h3>Social & content</h3><p>Content strategy, social media management, Reels, editorial planning and community engagement.</p></article>
+          <article class="capability"><span class="cap-icon" aria-hidden="true">⌁</span><h3>Campaigns & communications</h3><p>Integrated campaigns, email marketing, events, partnerships, PR support and fundraising communications.</p></article>
+          <article class="capability"><span class="cap-icon" aria-hidden="true">◇</span><h3>Leadership & delivery</h3><p>Project ownership, stakeholder management, collaboration, prioritisation and performance review.</p></article>
         </div>
       </div>
     </section>
@@ -295,7 +352,7 @@
       <div class="about-grid">
         <div class="about-sticky reveal"><span class="kicker">About</span><p class="about-text">I bring together <em>marketing, management and practical business thinking</em>.</p></div>
         <div class="reveal">
-          <p class="section-intro">I hold an MSc in Digital Marketing from Robert Gordon University and a BSc in International Hotel Management. My experience combines marketing and communications with business administration, coordination, customer experience and people support. I founded and managed DISIK in Mauritius alongside other work and studies, and previously supported HR operations at LUX* Grand Gaube. I enjoy roles where clear communication, commercial awareness and organised delivery all matter.</p>
+          <p class="section-intro">I hold an MSc in Digital Marketing from Robert Gordon University and a BSc in International Hotel Management from Vatel Mauritius. My experience spans Scotland and Mauritius, combining full-time marketing management, freelance work for a premium retail brand and founding my own business. I am now returning to Mauritius, bringing international experience, entrepreneurial thinking and a broad, hands-on marketing skill set.</p>
           <div class="timeline">
             <div class="timeline-row"><time>Feb 2025 — Oct 2026</time><div><h3>Marketing Manager · Auryn Adornments</h3><p>Marketing for a premium jewellery and piercing studio, including website development, brand content, promotions and events.</p></div></div>
             <div class="timeline-row"><time>Mar 2024 — Present</time><div><h3>Marketing Manager · The Bread Maker</h3><p>Content, website updates, campaigns, fundraising communications, events and local partnerships for a social enterprise.</p></div></div>
@@ -314,7 +371,7 @@
   </main>
 
   <footer class="contact">
-    <div class="shell"><span class="kicker">Marketing · Business Operations · Communications</span><h2>Good thinking. Clear communication. Reliable delivery.</h2><div class="contact-actions"><a class="btn primary" href="mailto:siddiqah2504@gmail.com">Email Siddiqah</a><a class="btn" href="assets/Siddiqah_Auckbarallee_CV.pdf" target="_blank">View CV</a></div><div class="footer"><span>© 2026 Siddiqah Auckbarallee</span><span>English · French · Mauritian Creole</span><span>Aberdeen, Scotland</span></div></div>
+    <div class="shell"><span class="kicker">Marketing · Business Operations · Communications</span><h2>Good thinking. Clear communication. Reliable delivery.</h2><div class="contact-actions"><a class="btn primary" href="mailto:siddiqah2504@gmail.com">Email Siddiqah</a><a class="btn" href="assets/Siddiqah_Auckbarallee_CV.pdf" target="_blank">View CV</a></div><div class="footer"><span>© 2026 Siddiqah Auckbarallee</span><span>English · French · Mauritian Creole</span><span>Returning to Mauritius · January 2027</span></div></div>
   </footer>
 
   <dialog id="case-modal" aria-labelledby="modal-title"><button class="modal-close" aria-label="Close case study">×</button><div class="modal-inner" id="modal-content"></div></dialog>
