@@ -267,6 +267,30 @@
     @media(max-width:900px){.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:before{inset:0 -3% 4%}}
     @media(max-width:560px){.capability-grid{grid-template-columns:1fr}.capability{min-height:0}.hero:before{border-radius:26px}.portrait-frame{box-shadow:9px 9px 0 rgba(148,126,190,.32)}}
 
+
+    .shuffle-section{background:linear-gradient(132deg,#f1e8fb 0%,#e9edfc 52%,#fbebf5 100%);color:#332849}
+    .shuffle-section .kicker{color:#8061a2}
+    .shuffle-section .section-intro{color:#5c526c}
+    .shuffle-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:-12px 0 22px}
+    .shuffle-hint{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#756887;font-weight:750}
+    .shuffle-button{display:inline-flex;align-items:center;gap:10px;border:1px solid #8061a2;background:rgba(255,255,255,.55);color:#503c6c;padding:12px 19px;border-radius:999px;font-weight:750;cursor:pointer;transition:transform .2s ease,background .2s ease}
+    .shuffle-button:hover{transform:translateY(-2px);background:#fff}
+    .shuffle-button span{font-size:20px}
+    .shuffle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .shuffle-card{position:relative;display:flex;flex-direction:column;min-height:310px;padding:25px;border:1px solid rgba(103,79,139,.18);border-radius:22px;background:rgba(255,255,255,.68);box-shadow:0 12px 34px rgba(76,58,108,.07);overflow:hidden;animation:cardArrive .38s ease both}
+    .shuffle-card:nth-child(2){background:rgba(255,255,255,.82)}
+    .shuffle-card:nth-child(3){background:rgba(247,241,255,.9)}
+    .shuffle-number{font-size:10px;font-weight:850;letter-spacing:.12em;color:#8b72a8}
+    .shuffle-symbol{display:grid;place-items:center;width:48px;height:48px;margin:24px 0 19px;border-radius:16px;background:linear-gradient(135deg,#e8dcf5,#dce4fa);color:#70558f;font-size:25px}
+    .shuffle-card h3{font-family:var(--serif);font-size:clamp(25px,2.4vw,34px);line-height:1.02;letter-spacing:-.035em;font-weight:400;margin:0 0 12px;color:#352849}
+    .shuffle-card p{font-size:15px;line-height:1.55;color:#62586e;margin:0 0 25px}
+    .shuffle-foot{margin-top:auto;padding-top:15px;border-top:1px solid rgba(103,79,139,.17);font-size:10px;font-weight:850;letter-spacing:.1em;color:#8b72a8}
+    .shuffle-note{margin:18px 0 0;color:#756887;font-size:13px}
+    @keyframes cardArrive{from{opacity:.45;transform:translateY(9px) rotate(-.5deg)}to{opacity:1;transform:none}}
+    @media(max-width:900px){.shuffle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shuffle-card{min-height:290px}}
+    @media(max-width:560px){.shuffle-grid{grid-template-columns:1fr}.shuffle-card{min-height:260px}.shuffle-toolbar{align-items:flex-start;flex-direction:column}.shuffle-button{align-self:flex-start}}
+    @media(prefers-reduced-motion:reduce){.shuffle-card{animation:none}}
+
 </style>
 </head>
 <body>
@@ -298,7 +322,23 @@
       <span>Marketing leadership</span><b>✦</b><span>Brand positioning</span><b>✦</b><span>Commercial growth</span><b>✦</b><span>Integrated marketing</span><b>✦</b><span>Digital transformation</span><b>✦</b><span>Creative direction</span><b>✦</b><span>Campaign management</span><b>✦</b><span>Stakeholder leadership</span><b>✦</b>
     </div></div>
 
-    <section class="proof">
+    <section class="shuffle-section" id="what-i-bring">
+    <div class="shell">
+      <div class="section-head reveal"><div><span class="kicker">A little more about my approach</span><h2>Shuffle the cards. See what I bring.</h2></div><p class="section-intro">There’s more to good marketing leadership than a list of skills. Here are a few of the ways I think, what I look for and the value I aim to bring to a business.</p></div>
+      <div class="shuffle-toolbar"><span class="shuffle-hint">A different perspective, every time.</span><button class="shuffle-button" id="shuffle-cards" type="button"><span aria-hidden="true">↻</span> Shuffle cards</button></div>
+      <div class="shuffle-grid" id="shuffle-grid" aria-live="polite">
+        <article class="shuffle-card"><span class="shuffle-number">01 / THE BIG PICTURE</span><span class="shuffle-symbol">✳</span><h3>Marketing should move the business forward.</h3><p>I start with the business ambition, understand the audience and market, then build a marketing direction that connects the two.</p><span class="shuffle-foot">STRATEGY WITH PURPOSE</span></article>
+        <article class="shuffle-card"><span class="shuffle-number">02 / THE BRAND</span><span class="shuffle-symbol">◇</span><h3>Make the brand mean something.</h3><p>Strong brands are more than attractive visuals. I bring positioning, personality and consistency together to create a brand people recognise and remember.</p><span class="shuffle-foot">IDENTITY · POSITIONING · EXPERIENCE</span></article>
+        <article class="shuffle-card"><span class="shuffle-number">03 / THE OPPORTUNITY</span><span class="shuffle-symbol">↗</span><h3>Find the opportunity others overlook.</h3><p>I look at customers, competitors, products and the wider market to spot where the business can stand out, grow and create value.</p><span class="shuffle-foot">COMMERCIAL CURIOSITY</span></article>
+        <article class="shuffle-card"><span class="shuffle-number">04 / THE CONNECTION</span><span class="shuffle-symbol">∞</span><h3>Every channel should tell one story.</h3><p>Digital, traditional, content, partnerships and customer experience should work together — not compete for attention or feel disconnected.</p><span class="shuffle-foot">INTEGRATED THINKING</span></article>
+        <article class="shuffle-card"><span class="shuffle-number">05 / THE CREATIVE</span><span class="shuffle-symbol">✎</span><h3>Make the strategy impossible to ignore.</h3><p>I bring ideas to life through creative direction, design and storytelling, keeping the work distinctive while staying true to the brand and its goals.</p><span class="shuffle-foot">CREATIVITY WITH DIRECTION</span></article>
+        <article class="shuffle-card"><span class="shuffle-number">06 / THE DELIVERY</span><span class="shuffle-symbol">↗</span><h3>Good ideas deserve great execution.</h3><p>I value clear priorities, thoughtful planning and strong relationships. The details matter — because that’s where strategy becomes real.</p><span class="shuffle-foot">OWNERSHIP · COLLABORATION · ACTION</span></article>
+      </div>
+      <p class="shuffle-note">A few principles I bring to the table — not a list of job titles or claims.</p>
+    </div>
+  </section>
+
+  <section class="proof">
       <div class="shell proof-grid reveal">
         <div class="proof-item"><div class="proof-number">£21,240</div><div class="proof-label">raised through The Bread Maker’s Pedal with Purpose fundraising campaign</div></div>
         <div class="proof-item"><div class="proof-number">2</div><div class="proof-label">markets shaping my experience: Mauritius and the United Kingdom</div></div>
@@ -398,6 +438,26 @@
       const chosen = button.dataset.filter;
       projects.forEach(project => project.classList.toggle('hidden', chosen !== 'all' && !project.dataset.categories.includes(chosen)));
     }));
+
+
+    const shuffleGrid = document.querySelector('#shuffle-grid');
+    const shuffleButton = document.querySelector('#shuffle-cards');
+    if (shuffleGrid && shuffleButton) {
+      shuffleButton.addEventListener('click', () => {
+        const cards = Array.from(shuffleGrid.children);
+        for (let i = cards.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [cards[i], cards[j]] = [cards[j], cards[i]];
+        }
+        shuffleGrid.replaceChildren(...cards);
+        cards.forEach((card, index) => {
+          card.style.animation = 'none';
+          void card.offsetWidth;
+          card.style.animation = '';
+          card.querySelector('.shuffle-number').textContent = String(index + 1).padStart(2, '0') + ' / ' + card.querySelector('.shuffle-number').textContent.split(' / ').slice(1).join(' / ');
+        });
+      });
+    }
 
     const modal = document.querySelector('#case-modal');
     const modalContent = document.querySelector('#modal-content');
