@@ -268,6 +268,7 @@
     @media(max-width:560px){.capability-grid{grid-template-columns:1fr}.capability{min-height:0}.hero:before{border-radius:26px}.portrait-frame{box-shadow:9px 9px 0 rgba(148,126,190,.32)}}
 
 
+    .btn.secondary{background:rgba(255,255,255,.68);color:var(--ink);border:1px solid rgba(91,70,121,.25)}.btn.secondary:hover{background:#fff;transform:translateY(-2px)}
     .shuffle-section{background:linear-gradient(132deg,#f1e8fb 0%,#e9edfc 52%,#fbebf5 100%);color:#332849}
     .shuffle-section .kicker{color:#8061a2}
     .shuffle-section .section-intro{color:#5c526c}
@@ -454,7 +455,9 @@
           card.style.animation = 'none';
           void card.offsetWidth;
           card.style.animation = '';
-          card.querySelector('.shuffle-number').textContent = String(index + 1).padStart(2, '0') + ' / ' + card.querySelector('.shuffle-number').textContent.split(' / ').slice(1).join(' / ');
+          const number = card.querySelector('.shuffle-number');
+          if (!number.dataset.label) number.dataset.label = number.textContent.split(' / ').slice(1).join(' / ');
+          number.textContent = String(index + 1).padStart(2, '0') + ' / ' + number.dataset.label;
         });
       });
     }
